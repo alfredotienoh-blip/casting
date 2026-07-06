@@ -19,3 +19,12 @@ print(z) #z will be 3.0
 
 w=float("4.2") #w will be 4.2
 print(w)
+
+x=str("s1") 
+print(x) #x will be 's1'
+
+y=str(2)
+print(y) #y will be '2'
+
+z=str(3.0)
+print(z) #z will be '3.0'
